@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  h1, h2, h3 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .receipt-edge {
+    background-image: radial-gradient(circle at 6px 0, transparent 6px, theme("colors.paper") 6.5px);
+    background-size: 16px 12px;
+    background-repeat: repeat-x;
+    background-position: bottom;
+  }
+
+  .receipt-edge-top {
+    background-image: radial-gradient(circle at 6px 12px, transparent 6px, theme("colors.paper") 6.5px);
+    background-size: 16px 12px;
+    background-repeat: repeat-x;
+    background-position: top;
+  }
+
+  .dash-divider {
+    background-image: linear-gradient(to right, theme("colors.ink" / 25%) 0 8px, transparent 8px 14px);
+    background-size: 14px 1px;
+    background-repeat: repeat-x;
+    height: 1px;
+  }
+
+  .focus-ring {
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-paper;
+  }
+}
